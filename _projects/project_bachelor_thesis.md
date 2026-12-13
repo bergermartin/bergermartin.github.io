@@ -8,7 +8,7 @@ category: work
 ---
 [Bachelor's Thesis - Dimension splitting combined with Chebyshev tensor approximation (German)]({{ site.url }}/assets/pdf/bachelorthesis.pdf)
 
-For my bachelor's thesis I worked on combining dimension splitting methods with Chebyshev tensor approximations in order to numerically solve inhomogenous evolution equations on the unit square $$(0,1)^2$$.
+For my bachelor's thesis I worked on combining dimension splitting methods with Chebyshev tensor approximations in order to numerically solve inhomogenous evolution equations on the unit square (0,1)<sup>2</sup>.
 
 Numerical experiments were conducted in ```Matlab``` using the [```Chebfun```](https://www.chebfun.org/) package.
 
