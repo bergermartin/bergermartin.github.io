@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Mathematician | Data Scientist | Freelancer 
+subtitle: Mathematician | Research Scientist
 
 profile:
   align: right

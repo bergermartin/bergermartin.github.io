@@ -10,7 +10,7 @@ email: martin@solvable.at
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Mathematician | Research Scientist 
 footer_text: >
-  Kellerstraße, 81667 München, Germany; martin@solvable.at
+  martin@solvable.at
 keywords: # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
